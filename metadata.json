@@ -1,0 +1,7 @@
+{
+  "name": "Audio To Text With AI",
+  "description": "A world-class speech-to-text transcription suite powered by Gemini. Features real-time low-latency transcription and file-based audio processing with an elegant, modern interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
